@@ -1,4 +1,4 @@
-# RenderStackNode [Blender Addon]
+# RenderStackNode
 
 RenderStackNode is an addon that provide users with node-based, flexible rendering output workflow.
 
