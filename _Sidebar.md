@@ -1,1 +1,5 @@
-How it works
+1. How it works
+2. Download and Install
+3. Set up a simple task
+4. Nodes
+> Camera  
