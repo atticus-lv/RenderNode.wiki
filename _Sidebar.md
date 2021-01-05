@@ -2,4 +2,5 @@
 2. Download and Install
 3. Set up a simple task
 4. Nodes
-> Camera  
+    * Camera
+
