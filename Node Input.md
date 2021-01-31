@@ -31,5 +31,3 @@ This node allow you to write changes in json way.
 Check out the RenderList node for more details
 
 
-
-## WIP

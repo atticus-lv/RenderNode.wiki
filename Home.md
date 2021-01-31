@@ -53,22 +53,4 @@ The 'Text' file contains:
 
 
 
-### Install
-
-##### Common User
-
-Click [here](https://github.com/atticus-lv/RenderStackNode/archive/main.zip) to down the zip file, then install as usual addon 
-
-##### Familiar with **git**
-
-Go to your addon folder(For example,you are using windows)
-
-`C:\Users\{YourUserName}\AppData\Roaming\Blender Foundation\Blender\2.92\scripts\addons`
-
-Then right click and **git bash here**, type in:
-
-`$ git clone https://github.com/atticus-lv/RenderStackNode.git`
-
-
-
 ### Set up a task
