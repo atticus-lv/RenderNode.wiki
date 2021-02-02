@@ -15,7 +15,8 @@
 + [Scripts](https://github.com/atticus-lv/RenderStackNode/wiki/Node-Scripts)
 + [Layout](https://github.com/atticus-lv/RenderStackNode/wiki/Node-Layout)
 
-### Update Log 
+### Update Log
 
-+ [v1.14](https://github.com/atticus-lv/RenderStackNode/wiki/log/v114)
++ [v1.14](https://github.com/atticus-lv/RenderStackNode/wiki/update-log)
 
++ 
