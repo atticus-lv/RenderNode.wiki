@@ -52,5 +52,3 @@ The 'Text' file contains:
 > when it links to a **task** which is linking to a **viewer**,the scene will load these changes.
 
 
-
-### Set up a task
