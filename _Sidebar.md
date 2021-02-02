@@ -1,11 +1,11 @@
 ### [Home](https://github.com/atticus-lv/RenderStackNode/wiki)
 
 1. [How it works](https://github.com/atticus-lv/RenderStackNode/wiki#how-it-works)
-2. [Set up a simple task](https://github.com/atticus-lv/RenderStackNode/wiki#set-up-a-task)
+2. [Set up a simple task](https://github.com/atticus-lv/RenderStackNode/wiki/Set-up-a-task)
 
 
 
-### Nodes v1.1.3
+### Nodes v1.1.4
 
 + [Task](https://github.com/atticus-lv/RenderStackNode/wiki/Node-Task)	
 + [Input](https://github.com/atticus-lv/RenderStackNode/wiki/Node-Input)
