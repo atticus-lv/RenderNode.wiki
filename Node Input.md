@@ -2,7 +2,9 @@
 
 This node let you to set the camera as the scene camera
 
-It will do nothing if the camera is empty
+It will do nothing if the camera is empty 
+
+![test](img/camera.gif)
 
 ### World
 
