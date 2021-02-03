@@ -4,6 +4,8 @@ This node let you to set the camera as the scene camera
 
 It will do nothing if the camera is empty 
 
+<video src="video/2021-02-04%2001-08-25.mp4"></video>
+
 ### World
 
 This node let you to set a world as the scene world
