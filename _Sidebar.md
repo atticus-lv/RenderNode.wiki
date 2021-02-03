@@ -2,8 +2,8 @@
 
 1. [Intro](https://github.com/atticus-lv/RenderStackNode/wiki#intro)
 2. [How it works](https://github.com/atticus-lv/RenderStackNode/wiki/How-it-works)
-3. [Set up a simple task](https://github.com/atticus-lv/RenderStackNode/wiki/Set-up-a-task)
-
+3. [Interfaces](https://github.com/atticus-lv/RenderStack/wiki/Interface)
+4. [Set up a simple task](https://github.com/atticus-lv/RenderStackNode/wiki/Set-up-a-task)
 
 
 ### Nodes
