@@ -1,4 +1,9 @@
-### v1.1.5 (WIP)
+### v1.1.6 (WIP)
+
++ add object data node
++ add object modifier node
+
+### v1.1.5
 
 + add render display type 
 + add frame completed style in preference
