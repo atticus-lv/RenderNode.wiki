@@ -1,4 +1,13 @@
-### v1.1.6 (WIP)
+### v1.1.8(WIP)
+
++ fix path error on mac
+
+### v1.1.7
+
++ auto add/remove input for connecting nodes
++ fix error
+
+### v1.1.6
 
 + add object data node
 + add object modifier node
