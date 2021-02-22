@@ -18,4 +18,4 @@
 
 ### Update Log
 
-+ [v1.1.4](https://github.com/atticus-lv/RenderStackNode/wiki/update-log)
++ [v1.1.8](https://github.com/atticus-lv/RenderStackNode/wiki/update-log)
